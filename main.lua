@@ -227,6 +227,7 @@ function love.draw()
     love.graphics.print((hour == 0 and 12 or hour) .. " AM", 700, 10)
     love.graphics.print("Energy: " .. math.ceil(ener) .. "%", 10, 10)
   elseif state == "scare" then
+    local dx, dy = love.math.random(-20, 20), love.math.random(-20, 20)
     drawAnim(kill, 50 + dx, 20 + dy, 700, 560)
     center("Enter: return to menu", 560)
   else
